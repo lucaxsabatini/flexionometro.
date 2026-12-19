@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Flexionómetro">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Flexionómetro FULL™</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">ENTRENAMIENTO · METRÓNOMO</div>
+      <h1>FLEXIONÓMETRO <span>FULL™</span></h1>
+      <p class="subtitle">UN PITIDO PARA CADA CAMBIO DE MOVIMIENTO.</p>
+    </header>
+
+    <section class="display" aria-live="polite">
+      <div class="phase-label">AHORA TOCA</div>
+      <div id="phase" class="phase ready">PREPARADO</div>
+      <div id="reps" class="reps">0</div>
+      <div class="reps-label">FLEXIONES COMPLETADAS</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><span>TIEMPO</span><strong id="elapsed">00:00</strong></div>
+      <div class="stat"><span>RITMO</span><strong id="tempo">1 + 1 S</strong></div>
+    </section>
+
+    <section class="settings">
+      <div class="setting-heading">
+        <label for="interval">DURACIÓN DE CADA FASE</label>
+        <strong id="intervalValue">1,0 s</strong>
+      </div>
+      <input id="interval" type="range" min="0.5" max="3" step="0.5" value="1">
+      <div class="range-labels"><span>0,5 s</span><span>3 s</span></div>
+
+      <label class="toggle"><input id="sound" type="checkbox" checked> <span>PITIDOS ACTIVADOS</span></label>
+      <label class="toggle"><input id="vibration" type="checkbox" checked> <span>VIBRACIÓN ACTIVADA</span></label>
+    </section>
+
+    <section class="controls">
+      <button id="start" class="primary">▶ EMPEZAR</button>
+      <button id="reset" class="secondary">↺ REINICIAR</button>
+    </section>
+
+    <p id="status" class="status">LISTO. PULSA EMPEZAR CUANDO ESTÉS PREPARADO.</p>
+    <p class="hint">🔽 BAJA · 🔼 SUBE · CADA DOS PITIDOS = 1 FLEXIÓN</p>
+    <p class="safety">NO AGUANTES LA RESPIRACIÓN. PARA SI NOTAS MAREO, DOLOR O FALTA DE AIRE INTENSA.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
